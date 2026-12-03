@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" alt="Jadson Mendonça - Junior Full Stack Developer" width="100%" />
+</p>
 # Jadson Freire de Mendonça
 
 ### Junior Full Stack Developer
