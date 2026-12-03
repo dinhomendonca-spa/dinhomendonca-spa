@@ -1,14 +1,3 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Jadson Mendonça — Desenvolvedor Front-end. React, Next.js e TypeScript. Oportunidades júnior e trabalho remoto no Brasil." />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jadson-mendonca/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:dinho_mendonca@icloud.com">E-mail</a> &nbsp;·&nbsp;
-  <a href="https://visiteminhaloja.online/loja/loja-ai-demonstracao">Demonstração do Loja AI</a>
-</p>
-
-
 # Jadson Freire de Mendonça
 
 ### Junior Full Stack Developer
